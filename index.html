@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castaway</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="apple-touch-icon" href="./favicon/apple-touch-icon.png">
+    <link rel="icon" sizes="32x32" href="./favicon/favicon-32x32.png">
+    <link rel="icon" sizes="16x16" href="./favicon/favicon-16x16.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="menu">
+        <div class="menu_block">
+            <div class="menu_close">
+                <img src="icons/Close (1).svg" alt="close">
+            </div>
+            <nav>
+                <ul class="menu_list_mobil">
+                    <li class="menu_link"><a href="">Home</a></li>
+                    <li class="menu_link"><a href="">Episodes</a></li>
+                    <li class="menu_link"><a href="">About</a></li>
+                    <li class="menu_link"><a href="">Contact</a></li>
+
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <header class="header">
+        <div class="hamburger">
+            <span class="top"></span>
+            <span class="mid"></span>
+            <span class="min"></span>
+        </div>
+
+        <div class="header_wrapper">
+            <div class="header_logo">
+                <a href="#"><img src="img/header_logo.png" alt="logo"></a>
+            </div>
+            <ul class="header_nav">
+                <li><a class="home" href="#">Home</a></li>
+                <li class="epis">
+                    <a href="#">Episodes
+                        <svg id="svg" width="10pt" height="10pt" viewBox="0 0 512 512"
+                            preserveAspectRatio="xMidYMid meet">
+                            <g transform="translate(0,512) scale(0.1,-0.1)" fill="#fff" stroke="none">
+                                <path d="M415 4146 c-69 -30 -111 -124 -85 -190
+                                    11 -30 2062 -2877 2109 -2929
+                                    36 -40 73 -57 121 -57
+                                    48 0 85 17 121 57
+                                    60 65 2101 2905 2110 2935
+                                    21 72 -19 155 -88 184
+                                    -48 20 -4242 20 -4288 0z"></path>
+                            </g>
+                        </svg>
+
+                    </a>
+                </li>
+                <li><a class="About" href="#about">About</a></li>
+                <li><a class="Contact" href="#">Contact</a></li>
+            </ul>
+        </div>
+        <div class="header_nav_desc hidden">
+            <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore minima cupiditate cumque, quia ipsam.
+            </p>
+        </div>
+
+    </header>
+
+    <section class="promo">
+        <div class="container">
+            <div class="promo_wrapper">
+                <div class="promo_img-bef"></div>
+                <img src="img/promo_img.jpg" alt="img" class="promo_img">
+
+                <div class="promo_items">
+                    <div class="promo_title">
+                        <h1>
+                            Take your <br>podcast to the <br>next <span>level</span>
+                        </h1>
+                        <img src="icons/line_title.png" alt="line">
+                    </div>
+                    <div class="promo_links">
+                        <div class="promo_links-title">
+                            <h3>Listen on</h3>
+                        </div>
+                        <div class="promo_links-imgs">
+                            <a href="#"><img src="icons/spotyfy.png" alt=""></a>
+                            <a href="#"><img src="icons/orange.png" alt=""></a>
+                            <a href="#"><img src="icons/soundcloud.png" alt=""></a>
+                            <a href="#"><img src="icons/purple.png" alt=""></a>
+                            <a href="#"><img src="icons/wifi.png" alt=""></a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="Episode">
+        <div class="container">
+            <div class="episode_title">
+                <h1>Latest episodes</h1>
+                <button class="episode_btn-view">View all episodes</button>
+            </div>
+            <div class="episode_wrapper">
+                <div class="episodes-all">
+                    <div class="episode3_img">
+                        <img src="img/episode3_img.png" alt="img">
+                    </div>
+                    <div class="episode_card-title">
+                        <h3>Gear</h3>
+                        <h4>Episode 3</h4>
+                        <h2>Should you get outboard audio gear?</h2>
+                        <p>Is hardware really worth it when it comes to podcasting? The answer is...it depends. Here’s
+                            our
+                            reasons on why you might want to consider picking something up.</p>
+
+                        <button class=" episode-btn">View Episode Details</button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="episode_wrapper">
+                <div class="episodes-all">
+                    <div class="episode3_img">
+                        <img src="img/microphone.png" alt="img">
+                    </div>
+                    <div class="episode_card-title">
+                        <h3>Tips & Tricks</h3>
+                        <h4>Episode 2</h4>
+                        <h2>Mic tricks to take you to the next level</h2>
+                        <p>Stop rolling with those default settings on your mic. These small tweaks will take you from
+                            sounding good to great.</p>
+
+                        <button class=" episode-btn">View Episode Details</button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="episode_wrapper">
+                <div class="episodes-all">
+                    <div class="episode3_img">
+                        <img src="img/man-micro.png" alt="img">
+                    </div>
+                    <div class="episode_card-title">
+                        <h3>Gear</h3>
+                        <h4>Episode 1</h4>
+                        <h2>The best microphone under $200</h2>
+                        <p>With so many microphones on the market, how are you supposed to know what’s the best? Take a
+                            look at our top picks.</p>
+
+                        <button class=" episode-btn">View Episode Details</button>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+
+        </div>
+    </section>
+
+    <section class="info" id="about">
+        <div class="container">
+            <div class="info_wrapper">
+                <div class="info_left">
+                    <div class="info_arrow">
+                        <img src="icons/arrow1.png" alt="arrow">
+                    </div>
+                    <h4>Meet your host</h4>
+                    <h1>Jacob Paulaner</h1>
+                    <div class="info_desc1">
+                        <p>Jacob has a background in audio engineering, and has been podcasting since the early days.
+                        </p>
+
+                    </div>
+                    <div class="info_desc2">
+                        <p>
+                            He’s here to help you level up your game by sharing everything he’s learned along the way.
+                        </p>
+                    </div>
+                </div>
+                <div class="info_right">
+                    <img src="img/info_img.png" alt="img">
+                </div>
+
+            </div>
+        </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="Subscribe">
+        <div class="container">
+            <div class="subs_wrapper">
+                <div class="subs_title">
+                    <h4>Email Newsletter</h4>
+                    <h1>Subscribe for updates</h1>
+                </div>
+
+                <div class="subs_form">
+                    <form class="form" action="#">
+                        <input name="name" type="text" required placeholder="Name">
+                        <input name="email" type="email" required placeholder="Email">
+                        <button type="submit" class="subs_btn-submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <coments class="coments">
+        <div class="container">
+            <div class="coments_wrapper">
+                <div class="coments_box">
+                    <div class="coments_stars">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                    </div>
+
+                    <div class="coments_title">
+                        <div class="coments_text">
+                            <h2>I can’t recommend this podcast enough</h2>
+                        </div>
+                        <div class="coments_desc">
+                            <p>Betty Lacey</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="coments_box">
+                    <div class="coments_stars">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                    </div>
+
+                    <div class="coments_title">
+                        <div class="coments_text">
+                            <h2>Jacob is the best in the business</h2>
+                        </div>
+                        <div class="coments_desc">
+                            <p>Adam Driver</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="coments_box">
+                    <div class="coments_stars">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                    </div>
+
+                    <div class="coments_title">
+                        <div class="coments_text">
+                            <h2>A wealth of audio knowledge</h2>
+                        </div>
+                        <div class="coments_desc">
+                            <p>Marcus Brown</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="coments_box">
+                    <div class="coments_stars">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                    </div>
+
+                    <div class="coments_title">
+                        <div class="coments_text">
+                            <h2>Every episode is a gem!</h2>
+                        </div>
+                        <div class="coments_desc">
+                            <p>Jessica Knowl</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="coments_box">
+                    <div class="coments_stars">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                    </div>
+
+                    <div class="coments_title">
+                        <div class="coments_text">
+                            <h2>Whoa whoa, let me take some notes!</h2>
+                        </div>
+                        <div class="coments_desc">
+                            <p>Scott Adams</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="coments_box">
+                    <div class="coments_stars">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                        <img src="/icons/star.png" alt="">
+                    </div>
+
+                    <div class="coments_title">
+                        <div class="coments_text">
+                            <h2>I’ve upped my game considerably since I started listening</h2>
+                        </div>
+                        <div class="coments_desc">
+                            <p>Steven Blast</p>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </coments>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_wrapper">
+                <div class="footer_logo">
+                    <a href=""><img src="/img/header_logo.png" alt="logo_footer"></a>
+
+                    <div class="footer_links-media">
+                        <a href="#"><img src="icons/instagram.png" alt=""></a>
+                        <a href="#"><img src="icons/twiter.png" alt=""></a>
+                        <a href="#"><img src="icons/facebook.png" alt=""></a>
+
+                    </div>
+                </div>
+                <div class="footer_list">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Episodes</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+
+                </div>
+                <div class="footer_list2">
+                    <ul>
+                        <li><a href="#">Style Guide</a></li>
+                        <li><a href="#">Instructions</a></li>
+                        <li><a href="#">Changelog</a></li>
+                        <li><a href="#">Credit</a></li>
+                        <li><a href="#">Powered by Webflow</a></li>
+                        <li><a href="#">Licenses</a></li>
+                    </ul>
+                </div>
+                <div class="footer_icons">
+                    <a href="#"><img src="icons/spotyfy.png" alt=""></a>
+                    <a href="#"><img src="icons/orange.png" alt=""></a>
+                    <a href="#"><img src="icons/soundcloud.png" alt=""></a>
+                    <a href="#"><img src="icons/purple.png" alt=""></a>
+                    <a href="#"><img src="icons/wifi.png" alt=""></a>
+
+                </div>
+
+            </div>
+        </div>
+
+    </footer>
+
+
+
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>
